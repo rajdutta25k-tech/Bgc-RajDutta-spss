@@ -1,0 +1,501 @@
+Member_ID,Age,Gender,Membership_Type,Months_As_Member,Workout_Days_Per_Week,Average_Workout_Minutes,Attendance_Percentage,Group_Class_Participation,Personal_Training_Sessions_Per_Month,Monthly_Fee_INR,Missed_Payments_Last_6_Months,Support_Complaints_Last_6_Months,Satisfaction_Rating_1_to_5,Payment_Method,Renewed_Membership
+GYM0001,21,Female,Monthly,33,0,41,0,Medium,0,2122,0,0,5,UPI,No
+GYM0002,51,Female,Monthly,5,1,60,14,Medium,0,1802,0,3,5,UPI,No
+GYM0003,46,Male,Monthly,42,0,48,0,Low,1,1453,0,0,4,UPI,No
+GYM0004,36,Male,Monthly,43,0,49,0,High,3,2122,0,1,3,Cash,No
+GYM0005,36,Male,Quarterly,34,1,68,6,Low,1,1184,0,0,5,UPI,No
+GYM0006,54,Female,Monthly,45,5,35,54,Low,1,1638,0,0,3,Card,No
+GYM0007,21,Female,Monthly,21,3,76,44,Medium,0,1346,0,0,3,Bank Transfer,No
+GYM0008,47,Male,Annual,40,5,34,62,Low,0,1355,0,2,2,Card,Yes
+GYM0009,26,Male,Monthly,35,4,47,58,Low,1,1784,0,0,5,UPI,No
+GYM0010,22,Female,Monthly,28,4,91,48,High,3,1966,0,1,4,Bank Transfer,Yes
+GYM0011,40,Male,Quarterly,9,2,77,15,Medium,0,1435,0,2,5,Card,No
+GYM0012,59,Female,Monthly,27,4,60,60,Low,1,1943,0,0,2,UPI,Yes
+GYM0013,49,Male,Monthly,44,4,42,59,Medium,2,1483,1,0,5,Card,No
+GYM0014,50,Male,Monthly,48,2,49,36,Medium,0,1447,1,0,4,Cash,No
+GYM0015,48,Female,Annual,22,4,59,83,Low,1,1034,2,0,4,UPI,Yes
+GYM0016,51,Male,Monthly,12,4,59,60,Low,1,1360,0,0,2,Card,Yes
+GYM0017,40,Male,Monthly,36,2,56,34,Medium,2,1605,0,0,5,UPI,No
+GYM0018,23,Male,Monthly,4,2,57,16,Medium,0,1558,0,0,4,UPI,No
+GYM0019,54,Male,Monthly,8,1,54,0,High,1,1480,0,0,4,Cash,No
+GYM0020,37,Male,Quarterly,27,3,33,62,Medium,0,1761,2,1,4,UPI,No
+GYM0021,39,Male,Monthly,48,4,49,46,Low,2,1532,0,1,3,UPI,Yes
+GYM0022,33,Male,Quarterly,16,2,74,16,Medium,1,1455,0,0,3,UPI,Yes
+GYM0023,25,Male,Quarterly,22,3,35,42,Medium,1,1055,0,0,3,UPI,No
+GYM0024,57,Female,Annual,16,4,55,56,Low,2,1159,0,1,2,UPI,No
+GYM0025,51,Female,Monthly,22,4,44,46,Medium,0,1469,0,0,4,Card,Yes
+GYM0026,45,Male,Annual,1,6,60,82,Low,2,1131,1,0,5,UPI,Yes
+GYM0027,35,Male,Quarterly,29,5,51,86,High,3,1753,0,1,3,UPI,Yes
+GYM0028,53,Male,Monthly,29,2,83,19,High,2,1477,0,0,4,Cash,No
+GYM0029,41,Female,Quarterly,16,6,67,69,Medium,1,1329,1,1,3,Bank Transfer,No
+GYM0030,37,Female,Annual,13,2,36,40,High,0,1064,0,0,4,UPI,No
+GYM0031,37,Male,Monthly,37,5,69,77,High,2,1897,0,1,3,UPI,Yes
+GYM0032,27,Male,Annual,10,3,45,35,Low,0,1033,0,0,3,UPI,No
+GYM0033,21,Male,Monthly,3,3,48,24,Medium,2,1814,0,0,5,UPI,No
+GYM0034,41,Male,Quarterly,2,0,63,0,Medium,0,1468,0,0,4,UPI,No
+GYM0035,56,Male,Annual,43,3,50,42,Low,2,1250,0,1,5,Bank Transfer,Yes
+GYM0036,20,Male,Monthly,18,1,73,28,Medium,2,1783,1,0,4,Cash,No
+GYM0037,54,Male,Annual,5,5,45,59,Low,3,905,0,0,3,UPI,Yes
+GYM0038,53,Male,Monthly,43,5,47,70,High,4,1498,0,1,5,Bank Transfer,Yes
+GYM0039,29,Male,Quarterly,8,2,47,37,Medium,2,1193,2,0,4,UPI,No
+GYM0040,45,Male,Quarterly,17,4,48,29,High,0,1507,0,1,4,UPI,No
+GYM0041,25,Female,Monthly,1,2,77,41,Medium,2,1899,0,1,5,UPI,Yes
+GYM0042,50,Male,Monthly,33,2,69,14,Low,1,1924,1,0,3,UPI,No
+GYM0043,48,Female,Monthly,34,4,87,61,High,1,1952,0,1,3,Cash,No
+GYM0044,33,Male,Monthly,37,3,97,46,Low,0,1949,0,0,3,UPI,Yes
+GYM0045,20,Female,Monthly,13,6,40,99,Low,1,1327,0,0,2,Card,Yes
+GYM0046,59,Female,Monthly,16,2,59,35,Medium,1,1866,1,1,3,UPI,No
+GYM0047,37,Other,Monthly,46,5,38,43,Medium,2,1964,0,0,5,Bank Transfer,Yes
+GYM0048,56,Female,Monthly,40,3,45,33,Medium,0,1403,0,0,4,Card,Yes
+GYM0049,47,Female,Quarterly,2,4,47,59,Low,0,1786,0,0,2,Card,No
+GYM0050,51,Female,Quarterly,34,3,40,41,Medium,2,1425,0,0,2,UPI,No
+GYM0051,50,Female,Quarterly,40,3,40,49,Low,2,1329,0,0,5,Bank Transfer,Yes
+GYM0052,26,Male,Monthly,27,3,56,52,Low,2,1953,1,1,4,Card,No
+GYM0053,33,Male,Annual,31,2,37,36,Medium,2,870,0,2,3,UPI,No
+GYM0054,38,Male,Quarterly,1,4,72,55,Low,0,1718,0,0,3,Cash,Yes
+GYM0055,39,Female,Monthly,2,4,42,35,Low,1,1827,0,0,2,UPI,No
+GYM0056,19,Male,Monthly,2,4,106,52,Medium,3,1851,0,0,5,UPI,Yes
+GYM0057,41,Male,Quarterly,8,6,50,91,Medium,1,1426,0,0,3,Card,Yes
+GYM0058,24,Female,Monthly,48,5,59,58,Low,0,2105,0,2,5,UPI,Yes
+GYM0059,49,Male,Quarterly,31,3,36,50,Medium,4,1344,1,0,4,UPI,Yes
+GYM0060,47,Male,Annual,38,4,87,68,Low,3,1375,0,1,5,UPI,Yes
+GYM0061,57,Male,Monthly,15,2,77,30,High,0,1828,0,1,4,UPI,No
+GYM0062,50,Male,Monthly,46,3,63,6,Low,1,1796,1,1,4,UPI,No
+GYM0063,33,Male,Annual,10,2,35,13,Low,3,1263,2,0,4,UPI,No
+GYM0064,59,Male,Quarterly,44,6,62,100,Medium,1,1478,0,0,4,Bank Transfer,Yes
+GYM0065,35,Male,Monthly,2,4,39,51,Low,2,1852,1,1,4,Card,No
+GYM0066,32,Male,Annual,1,3,83,19,Low,0,1188,0,0,3,Card,No
+GYM0067,56,Male,Annual,4,5,72,86,Low,0,1456,0,0,5,UPI,Yes
+GYM0068,33,Female,Quarterly,39,0,60,0,Medium,2,1567,0,0,3,Card,No
+GYM0069,21,Male,Quarterly,13,0,17,13,Medium,0,1484,0,1,4,UPI,No
+GYM0070,38,Female,Monthly,22,4,41,60,Medium,1,1845,0,0,4,UPI,No
+GYM0071,52,Female,Monthly,23,3,70,48,High,4,1231,0,1,4,Card,No
+GYM0072,26,Male,Quarterly,38,4,79,61,Medium,1,1569,0,0,3,UPI,Yes
+GYM0073,37,Male,Monthly,17,1,77,23,High,0,2049,0,1,4,Cash,Yes
+GYM0074,23,Male,Quarterly,1,3,31,70,Medium,1,1229,1,0,3,Cash,Yes
+GYM0075,47,Female,Annual,19,6,63,97,High,3,1286,0,1,2,Cash,Yes
+GYM0076,38,Female,Monthly,14,4,75,38,Medium,2,2101,0,0,4,UPI,No
+GYM0077,32,Female,Quarterly,36,3,30,48,Medium,4,1350,0,2,3,UPI,No
+GYM0078,27,Male,Monthly,37,3,58,57,Low,2,2085,0,0,2,UPI,Yes
+GYM0079,42,Female,Annual,5,3,63,57,Medium,1,1206,0,0,4,Cash,Yes
+GYM0080,46,Male,Monthly,39,0,53,0,Low,0,2152,0,0,4,Bank Transfer,No
+GYM0081,58,Female,Quarterly,4,4,27,71,Medium,1,1120,0,2,4,Bank Transfer,No
+GYM0082,36,Male,Quarterly,30,4,52,68,Low,1,1352,0,0,4,UPI,Yes
+GYM0083,24,Female,Monthly,19,1,52,45,Low,1,1589,0,0,2,Cash,Yes
+GYM0084,53,Female,Quarterly,15,2,55,20,High,1,1669,0,0,2,Card,No
+GYM0085,45,Male,Quarterly,24,1,48,8,Medium,1,1777,0,1,5,Cash,Yes
+GYM0086,48,Female,Quarterly,15,2,50,25,Medium,0,1485,0,0,3,Card,No
+GYM0087,22,Male,Quarterly,39,3,57,37,Medium,3,1784,0,0,4,UPI,Yes
+GYM0088,31,Female,Annual,47,0,66,0,Medium,0,936,0,1,3,UPI,No
+GYM0089,51,Male,Monthly,40,4,53,24,High,2,1796,0,0,4,Bank Transfer,No
+GYM0090,53,Female,Quarterly,22,4,51,52,Medium,3,1354,0,0,3,UPI,No
+GYM0091,36,Male,Monthly,25,3,60,47,Medium,1,1690,0,0,4,UPI,No
+GYM0092,52,Female,Quarterly,22,0,25,0,Medium,1,1249,1,0,4,UPI,No
+GYM0093,54,Female,Quarterly,39,2,66,52,Medium,3,1436,0,0,3,UPI,Yes
+GYM0094,34,Female,Monthly,27,5,58,72,Medium,1,1230,0,0,3,Bank Transfer,Yes
+GYM0095,56,Female,Monthly,23,0,59,15,High,2,1792,1,0,4,UPI,No
+GYM0096,30,Female,Annual,20,3,74,46,Medium,1,908,0,1,3,UPI,Yes
+GYM0097,28,Female,Monthly,19,1,25,24,Medium,1,1268,1,0,4,Cash,No
+GYM0098,47,Male,Quarterly,27,4,24,60,Medium,1,1008,1,0,5,Card,Yes
+GYM0099,45,Female,Monthly,34,2,63,45,Medium,1,1721,0,1,5,UPI,Yes
+GYM0100,24,Male,Annual,21,4,58,58,High,1,1134,0,1,4,UPI,No
+GYM0101,53,Female,Monthly,39,4,61,63,Medium,0,1497,0,0,4,UPI,Yes
+GYM0102,26,Male,Monthly,40,6,50,90,Medium,1,1455,1,0,2,UPI,Yes
+GYM0103,52,Male,Annual,21,3,69,39,Medium,0,1108,1,0,2,UPI,No
+GYM0104,18,Male,Annual,44,4,74,62,Medium,1,923,0,0,5,UPI,Yes
+GYM0105,52,Male,Monthly,9,1,66,41,Low,1,1361,1,0,3,Cash,No
+GYM0106,51,Male,Monthly,45,5,54,68,Medium,0,1416,1,0,3,Cash,Yes
+GYM0107,51,Female,Quarterly,15,2,22,34,High,0,1514,0,0,3,Cash,No
+GYM0108,46,Female,Annual,28,2,71,44,Medium,0,996,0,0,3,UPI,No
+GYM0109,38,Male,Monthly,14,3,79,57,Low,0,1401,0,0,2,UPI,Yes
+GYM0110,48,Female,Quarterly,22,1,69,14,Medium,2,1337,0,1,4,Bank Transfer,No
+GYM0111,29,Female,Quarterly,17,4,43,29,Medium,1,1580,0,1,3,Cash,No
+GYM0112,51,Male,Quarterly,34,5,69,78,Low,2,1143,0,2,3,Card,Yes
+GYM0113,41,Male,Quarterly,4,4,73,31,Medium,1,1779,0,1,3,UPI,No
+GYM0114,37,Male,Quarterly,41,1,84,32,Medium,0,1337,1,0,4,UPI,No
+GYM0115,39,Female,Monthly,44,3,43,45,High,3,2154,2,1,3,Card,No
+GYM0116,42,Male,Annual,28,4,54,69,Low,1,1472,0,0,3,Card,No
+GYM0117,19,Female,Annual,27,0,71,0,Low,2,1050,0,0,4,UPI,No
+GYM0118,24,Female,Quarterly,34,2,59,10,Medium,4,1090,0,0,3,Bank Transfer,No
+GYM0119,28,Male,Monthly,10,5,39,75,Low,1,1255,0,0,3,Card,No
+GYM0120,22,Female,Monthly,36,4,65,57,Medium,1,1979,0,0,4,Card,Yes
+GYM0121,36,Female,Quarterly,11,4,68,51,High,2,1410,0,0,4,UPI,Yes
+GYM0122,46,Male,Monthly,33,6,59,87,Low,2,1286,0,0,3,Cash,No
+GYM0123,46,Male,Annual,15,4,62,90,Medium,0,1135,0,0,4,Cash,Yes
+GYM0124,38,Male,Monthly,36,4,54,67,High,0,1390,0,0,3,UPI,Yes
+GYM0125,54,Male,Quarterly,38,7,83,100,Medium,2,1392,0,1,3,Card,No
+GYM0126,42,Male,Annual,11,3,43,53,Medium,2,1390,0,0,4,Card,No
+GYM0127,21,Female,Monthly,30,2,48,46,Medium,0,1489,1,2,4,Cash,No
+GYM0128,50,Male,Monthly,24,4,58,55,Low,2,2131,0,0,4,UPI,No
+GYM0129,42,Male,Quarterly,15,4,73,32,Low,0,1134,0,2,4,Cash,Yes
+GYM0130,45,Female,Quarterly,29,2,33,26,Medium,3,1313,0,0,4,UPI,No
+GYM0131,42,Male,Monthly,48,2,36,38,Medium,1,1638,0,0,4,UPI,Yes
+GYM0132,41,Female,Quarterly,1,7,23,88,Low,1,1638,0,0,4,UPI,Yes
+GYM0133,21,Female,Annual,46,4,59,55,Low,1,1025,1,1,4,UPI,Yes
+GYM0134,42,Male,Monthly,42,2,39,20,High,1,2179,1,0,4,UPI,No
+GYM0135,52,Male,Monthly,26,5,51,89,Low,3,1205,0,1,5,Card,Yes
+GYM0136,31,Other,Monthly,30,3,69,52,Medium,1,1664,0,0,4,Cash,No
+GYM0137,43,Female,Monthly,18,3,47,51,Medium,1,1319,0,1,4,UPI,Yes
+GYM0138,19,Female,Monthly,7,4,62,65,Medium,2,1634,2,0,4,Bank Transfer,Yes
+GYM0139,32,Male,Monthly,28,1,53,14,Low,2,1817,0,0,4,UPI,No
+GYM0140,36,Female,Quarterly,40,4,69,60,Low,0,1182,1,0,3,Card,Yes
+GYM0141,60,Female,Monthly,12,6,66,71,Medium,1,1509,1,1,4,Bank Transfer,No
+GYM0142,27,Male,Annual,35,4,46,31,Medium,0,881,0,0,5,Cash,Yes
+GYM0143,29,Female,Monthly,36,3,55,45,Low,1,1500,0,0,3,Card,No
+GYM0144,35,Female,Monthly,37,2,76,32,Medium,3,1526,0,0,4,Card,Yes
+GYM0145,60,Male,Quarterly,17,3,65,57,Medium,0,1793,0,0,3,UPI,Yes
+GYM0146,54,Male,Annual,19,3,34,62,Low,1,1170,3,1,3,UPI,No
+GYM0147,19,Female,Monthly,20,3,69,62,Medium,1,1296,0,0,5,UPI,Yes
+GYM0148,28,Male,Monthly,42,5,40,59,Low,0,1240,0,0,3,UPI,Yes
+GYM0149,53,Male,Monthly,44,1,82,10,Medium,0,1717,0,0,3,UPI,No
+GYM0150,20,Male,Quarterly,20,4,75,63,Low,3,1707,0,1,2,UPI,Yes
+GYM0151,54,Male,Monthly,47,3,63,73,Medium,3,1458,0,0,3,Bank Transfer,Yes
+GYM0152,30,Female,Monthly,28,4,61,75,Medium,2,1401,0,1,2,Cash,Yes
+GYM0153,57,Female,Monthly,19,2,54,42,Medium,2,1825,0,1,4,Cash,No
+GYM0154,30,Male,Quarterly,1,5,70,67,Medium,0,1473,0,0,5,Card,Yes
+GYM0155,36,Other,Annual,30,5,52,61,High,2,1348,0,1,3,UPI,Yes
+GYM0156,46,Female,Quarterly,31,5,62,81,Medium,1,1288,0,0,2,UPI,Yes
+GYM0157,23,Male,Quarterly,47,1,73,1,High,0,1294,1,0,4,Card,No
+GYM0158,41,Female,Monthly,35,4,48,54,Low,2,1753,1,1,3,Card,No
+GYM0159,39,Male,Monthly,2,4,48,56,Medium,2,1592,1,0,5,UPI,Yes
+GYM0160,51,Other,Monthly,28,1,38,33,Low,1,1930,1,0,3,UPI,No
+GYM0161,60,Female,Quarterly,36,3,40,39,Medium,0,1565,0,0,3,Card,No
+GYM0162,46,Female,Annual,24,4,27,28,Medium,1,1245,0,1,3,UPI,No
+GYM0163,35,Male,Annual,21,4,70,63,High,1,895,0,0,4,UPI,Yes
+GYM0164,35,Female,Annual,39,3,89,34,Medium,3,1237,0,2,3,UPI,No
+GYM0165,35,Male,Annual,30,4,82,58,Medium,2,1206,0,1,3,Card,Yes
+GYM0166,53,Male,Annual,33,5,30,70,Low,1,1004,0,1,3,Bank Transfer,No
+GYM0167,31,Male,Monthly,23,5,70,68,Low,0,1702,0,0,2,Card,No
+GYM0168,25,Female,Monthly,14,0,82,9,High,2,2018,0,0,4,Cash,No
+GYM0169,32,Male,Monthly,25,3,50,24,Low,2,2098,0,0,2,Cash,No
+GYM0170,18,Female,Quarterly,47,3,60,37,Low,1,1335,1,0,3,UPI,Yes
+GYM0171,22,Female,Monthly,29,1,24,22,High,2,1309,0,0,4,Card,No
+GYM0172,21,Male,Annual,34,3,63,35,High,1,873,0,0,4,Card,Yes
+GYM0173,51,Male,Quarterly,6,5,40,52,Medium,1,1233,0,0,4,Card,Yes
+GYM0174,49,Male,Quarterly,48,2,61,37,Medium,5,1423,0,0,4,UPI,No
+GYM0175,47,Female,Monthly,12,4,31,71,High,4,1794,0,2,5,Bank Transfer,No
+GYM0176,37,Female,Monthly,47,2,67,28,Low,2,1388,0,0,4,Bank Transfer,Yes
+GYM0177,48,Male,Monthly,22,2,75,5,Medium,0,1901,1,0,4,UPI,No
+GYM0178,24,Female,Annual,45,5,45,80,Medium,2,985,1,0,4,UPI,Yes
+GYM0179,56,Male,Quarterly,43,2,39,9,High,1,1795,0,0,4,UPI,No
+GYM0180,39,Female,Quarterly,37,4,21,61,High,5,1557,1,0,3,Cash,Yes
+GYM0181,58,Female,Monthly,44,0,53,0,Medium,1,1534,1,1,2,Card,No
+GYM0182,24,Female,Monthly,30,6,48,72,Low,0,1231,0,1,4,UPI,Yes
+GYM0183,39,Female,Monthly,41,4,32,52,Medium,3,1327,0,0,4,Cash,Yes
+GYM0184,47,Female,Quarterly,9,3,66,41,Low,1,1714,1,0,5,UPI,No
+GYM0185,39,Male,Quarterly,4,4,50,49,High,1,1281,1,1,3,UPI,Yes
+GYM0186,37,Male,Monthly,27,1,40,21,Low,1,1347,0,0,3,UPI,No
+GYM0187,25,Male,Annual,39,5,49,66,Low,1,969,0,0,4,Card,No
+GYM0188,34,Male,Monthly,37,3,76,55,Medium,3,1553,1,0,4,Card,No
+GYM0189,28,Female,Annual,26,3,68,46,Medium,2,1173,0,2,2,UPI,No
+GYM0190,30,Female,Monthly,26,2,56,20,High,0,1585,0,2,4,UPI,No
+GYM0191,47,Female,Monthly,30,2,69,18,Low,1,2200,0,0,2,Bank Transfer,No
+GYM0192,45,Male,Annual,42,4,38,37,High,1,806,0,0,3,Card,Yes
+GYM0193,44,Female,Monthly,41,4,59,61,Low,1,1964,1,0,5,Bank Transfer,No
+GYM0194,33,Male,Monthly,6,4,61,53,Low,0,1986,0,0,5,Card,No
+GYM0195,59,Male,Monthly,29,3,50,14,Medium,1,1228,0,0,3,Cash,No
+GYM0196,21,Female,Monthly,19,4,65,51,Low,0,1206,0,2,3,UPI,No
+GYM0197,32,Other,Quarterly,39,3,45,32,Medium,0,1183,0,1,4,Cash,Yes
+GYM0198,23,Female,Annual,25,7,67,100,Low,0,1193,1,0,5,UPI,No
+GYM0199,32,Male,Annual,48,1,67,0,Low,0,1134,0,0,3,UPI,No
+GYM0200,59,Female,Monthly,21,5,15,54,Medium,1,1846,1,0,3,UPI,No
+GYM0201,33,Male,Quarterly,33,5,78,85,Low,3,1464,0,0,5,UPI,Yes
+GYM0202,57,Female,Monthly,6,2,15,45,Medium,1,2151,0,0,3,Bank Transfer,No
+GYM0203,39,Female,Monthly,45,7,48,91,Medium,2,1496,1,0,4,Bank Transfer,No
+GYM0204,48,Male,Monthly,8,5,75,64,Low,0,2018,0,0,2,Cash,Yes
+GYM0205,37,Male,Annual,19,5,53,79,High,3,1251,0,1,3,UPI,No
+GYM0206,29,Male,Annual,41,3,33,15,Low,1,1415,0,0,2,Cash,Yes
+GYM0207,50,Other,Quarterly,47,3,39,21,Medium,3,1308,0,0,3,Cash,No
+GYM0208,59,Male,Quarterly,24,3,75,39,Low,1,1296,0,0,4,UPI,Yes
+GYM0209,29,Female,Quarterly,24,4,25,76,High,2,1672,2,0,4,Card,No
+GYM0210,51,Female,Quarterly,3,5,77,66,Medium,1,1694,2,0,3,Card,No
+GYM0211,29,Male,Quarterly,47,3,57,44,Medium,1,1419,0,1,3,UPI,No
+GYM0212,48,Male,Monthly,1,2,38,42,High,1,1643,1,1,3,Card,No
+GYM0213,51,Female,Monthly,2,4,48,82,Medium,0,2011,1,0,4,Cash,No
+GYM0214,37,Male,Monthly,23,5,41,65,High,0,1858,0,0,4,UPI,Yes
+GYM0215,49,Male,Annual,1,4,73,57,Medium,0,1218,1,0,1,UPI,Yes
+GYM0216,29,Female,Quarterly,8,4,70,79,High,0,1467,0,0,3,Card,No
+GYM0217,21,Female,Annual,31,3,29,25,High,2,866,0,0,4,Cash,No
+GYM0218,22,Female,Monthly,34,2,51,41,High,3,1932,0,0,4,Bank Transfer,No
+GYM0219,37,Male,Quarterly,15,2,43,16,Low,1,1666,0,1,4,Cash,No
+GYM0220,56,Male,Monthly,39,1,80,16,High,3,1291,0,0,4,Card,No
+GYM0221,23,Male,Monthly,30,4,35,54,High,3,1707,0,1,3,Card,No
+GYM0222,37,Male,Monthly,11,3,85,31,Medium,1,2030,0,3,3,Card,No
+GYM0223,48,Male,Monthly,35,3,57,31,Low,3,1677,0,0,3,Card,No
+GYM0224,26,Male,Annual,29,0,38,3,High,1,1076,1,0,5,UPI,No
+GYM0225,49,Male,Monthly,39,1,46,26,Low,0,1246,0,0,3,Card,No
+GYM0226,31,Male,Quarterly,8,5,44,70,Medium,1,1616,0,0,4,Card,Yes
+GYM0227,52,Male,Monthly,12,2,36,29,Medium,1,1961,0,0,4,Card,Yes
+GYM0228,42,Female,Monthly,15,4,60,64,Low,2,1355,1,0,5,Cash,No
+GYM0229,41,Female,Quarterly,17,1,37,3,Medium,3,1201,0,0,3,Card,No
+GYM0230,25,Male,Monthly,43,5,21,80,Low,1,1329,2,0,4,UPI,Yes
+GYM0231,37,Male,Annual,36,3,52,53,Medium,1,1239,2,0,5,UPI,No
+GYM0232,54,Male,Annual,27,4,27,88,High,1,1216,0,1,4,UPI,Yes
+GYM0233,18,Female,Quarterly,26,7,45,95,Medium,1,1193,0,0,3,UPI,Yes
+GYM0234,50,Male,Monthly,43,5,43,66,Medium,0,2019,0,1,3,UPI,No
+GYM0235,39,Male,Monthly,22,3,43,52,Low,2,1201,0,0,3,UPI,Yes
+GYM0236,48,Male,Annual,11,2,92,38,High,2,1372,0,1,4,UPI,Yes
+GYM0237,46,Male,Monthly,7,3,59,36,High,2,1482,0,0,4,UPI,No
+GYM0238,36,Male,Monthly,16,4,62,52,Low,3,2161,1,1,4,Cash,No
+GYM0239,31,Male,Monthly,32,3,28,49,Medium,0,1676,0,2,3,Cash,No
+GYM0240,44,Male,Quarterly,23,3,47,33,Medium,1,1233,0,1,3,UPI,No
+GYM0241,24,Female,Quarterly,21,5,62,67,Medium,0,1140,0,1,5,UPI,Yes
+GYM0242,43,Female,Quarterly,24,3,41,44,Medium,1,1099,0,2,3,UPI,No
+GYM0243,22,Female,Quarterly,47,7,73,100,Medium,0,1468,3,1,3,UPI,Yes
+GYM0244,45,Male,Monthly,48,3,38,36,Medium,0,1552,1,0,5,UPI,No
+GYM0245,45,Female,Annual,8,6,53,64,Low,2,1172,0,1,4,UPI,Yes
+GYM0246,21,Male,Monthly,6,4,48,34,Medium,0,1737,0,0,4,UPI,Yes
+GYM0247,50,Male,Quarterly,12,5,61,56,High,0,1473,0,0,3,Bank Transfer,No
+GYM0248,35,Female,Monthly,41,2,47,13,Low,1,1646,0,0,3,Card,No
+GYM0249,51,Male,Annual,23,2,53,27,Medium,2,1436,0,0,3,Cash,No
+GYM0250,19,Male,Monthly,42,4,54,43,Low,2,1205,1,0,2,UPI,Yes
+GYM0251,25,Female,Monthly,32,5,46,63,High,2,1239,2,1,4,UPI,No
+GYM0252,39,Female,Monthly,27,3,66,34,Medium,2,1775,0,1,4,Bank Transfer,Yes
+GYM0253,26,Female,Monthly,14,1,62,9,Medium,1,1714,0,1,5,UPI,No
+GYM0254,32,Male,Monthly,17,1,56,30,Low,1,1948,0,1,4,Card,No
+GYM0255,46,Male,Quarterly,8,1,51,22,Medium,2,1768,0,2,1,Bank Transfer,No
+GYM0256,24,Female,Monthly,25,1,72,14,High,0,1374,1,0,4,Card,No
+GYM0257,47,Male,Annual,14,3,54,37,Medium,1,1169,0,0,5,UPI,Yes
+GYM0258,22,Female,Monthly,15,5,53,66,Medium,0,2132,1,1,4,Card,No
+GYM0259,25,Male,Quarterly,2,3,60,47,Medium,1,1071,0,0,3,UPI,No
+GYM0260,43,Male,Monthly,39,0,87,7,Medium,1,1730,0,0,4,UPI,No
+GYM0261,52,Male,Quarterly,46,3,35,32,Medium,3,1647,0,0,3,UPI,No
+GYM0262,25,Female,Quarterly,24,3,71,43,Medium,3,1723,0,1,2,Cash,No
+GYM0263,30,Male,Monthly,26,6,26,61,Low,0,1218,0,1,3,Card,No
+GYM0264,57,Male,Annual,45,1,62,17,Medium,2,852,0,1,4,UPI,No
+GYM0265,60,Male,Monthly,25,3,85,52,High,2,1633,0,1,2,UPI,No
+GYM0266,42,Male,Monthly,30,6,66,82,High,0,1392,0,0,3,Card,No
+GYM0267,37,Male,Quarterly,21,4,61,79,High,0,1496,0,1,4,Bank Transfer,Yes
+GYM0268,32,Female,Annual,25,4,48,47,Medium,3,1016,0,0,3,UPI,No
+GYM0269,44,Male,Monthly,26,3,59,45,Low,0,1841,0,0,4,UPI,Yes
+GYM0270,43,Female,Monthly,35,4,54,57,Medium,0,1886,0,0,3,Cash,No
+GYM0271,30,Female,Annual,30,4,45,56,High,3,855,0,1,4,Cash,No
+GYM0272,18,Male,Quarterly,25,2,53,27,Medium,2,1440,0,0,3,Bank Transfer,No
+GYM0273,24,Male,Annual,4,5,61,73,Medium,2,1489,0,0,5,UPI,Yes
+GYM0274,59,Female,Quarterly,44,1,45,24,Medium,2,1787,1,0,2,UPI,No
+GYM0275,35,Male,Quarterly,43,4,44,74,High,0,1771,1,0,3,UPI,No
+GYM0276,38,Male,Monthly,9,3,35,43,High,2,1940,0,0,4,UPI,No
+GYM0277,38,Female,Annual,15,2,65,38,High,1,1479,1,0,5,Cash,Yes
+GYM0278,51,Other,Monthly,47,3,67,34,Medium,2,1255,1,0,4,UPI,Yes
+GYM0279,20,Female,Quarterly,16,2,62,38,Low,1,1321,1,0,4,Card,No
+GYM0280,21,Male,Monthly,39,2,74,19,Medium,3,2010,0,0,4,Bank Transfer,Yes
+GYM0281,29,Female,Quarterly,38,3,59,56,Medium,1,1412,0,1,3,Bank Transfer,No
+GYM0282,38,Female,Quarterly,42,2,65,55,High,1,1661,1,0,3,Card,No
+GYM0283,46,Male,Quarterly,1,4,63,56,Medium,1,1179,1,1,3,Bank Transfer,No
+GYM0284,39,Female,Annual,24,1,56,0,Medium,0,1000,1,0,2,UPI,No
+GYM0285,36,Male,Monthly,28,4,49,51,Medium,0,2134,1,1,4,UPI,No
+GYM0286,58,Male,Quarterly,41,1,96,29,Medium,0,1078,0,1,3,UPI,No
+GYM0287,24,Male,Monthly,11,2,50,35,Medium,2,1872,0,2,4,Bank Transfer,No
+GYM0288,42,Male,Monthly,15,2,47,32,Low,1,1296,0,1,2,Bank Transfer,Yes
+GYM0289,41,Male,Monthly,9,5,65,84,High,1,1572,0,0,4,UPI,Yes
+GYM0290,38,Female,Monthly,37,4,62,63,Medium,1,1833,0,0,3,UPI,No
+GYM0291,52,Other,Monthly,48,3,34,57,Medium,1,1845,0,0,5,UPI,No
+GYM0292,29,Male,Quarterly,7,4,77,68,Low,2,1051,0,0,4,UPI,Yes
+GYM0293,59,Female,Quarterly,12,0,56,18,Medium,0,1247,0,0,5,Cash,No
+GYM0294,32,Other,Quarterly,15,3,39,47,Medium,3,1054,1,0,3,UPI,Yes
+GYM0295,41,Male,Monthly,43,6,78,97,High,1,1987,2,0,4,Cash,Yes
+GYM0296,40,Male,Monthly,22,3,69,39,Low,1,1407,1,1,3,Card,Yes
+GYM0297,54,Male,Monthly,14,3,37,36,High,2,2113,0,2,3,UPI,No
+GYM0298,36,Male,Quarterly,16,4,88,78,Medium,1,1641,0,0,3,UPI,No
+GYM0299,30,Female,Annual,29,5,69,74,Low,2,1276,0,2,3,Bank Transfer,Yes
+GYM0300,18,Male,Monthly,19,0,58,10,Low,0,1328,0,1,3,Card,No
+GYM0301,33,Male,Quarterly,7,1,85,16,Low,2,1616,0,0,2,UPI,No
+GYM0302,53,Male,Monthly,40,4,61,50,High,1,1409,1,1,1,UPI,No
+GYM0303,18,Male,Monthly,21,2,58,29,Low,2,1296,1,1,3,Bank Transfer,Yes
+GYM0304,56,Female,Monthly,13,5,47,89,Medium,0,1651,0,0,4,Cash,Yes
+GYM0305,41,Male,Monthly,35,3,68,50,Medium,2,1726,0,0,2,Cash,No
+GYM0306,24,Male,Quarterly,36,0,66,0,High,2,1725,1,0,2,Card,No
+GYM0307,30,Male,Annual,8,1,58,12,Medium,3,809,0,1,5,Cash,No
+GYM0308,41,Male,Monthly,4,0,45,21,High,1,2199,0,1,3,UPI,Yes
+GYM0309,31,Female,Quarterly,3,3,60,40,Low,1,1121,1,1,4,Card,No
+GYM0310,22,Male,Quarterly,37,3,57,21,High,1,1220,0,0,4,UPI,No
+GYM0311,46,Male,Annual,31,3,35,66,Low,3,894,0,0,4,Card,No
+GYM0312,46,Male,Quarterly,39,5,33,80,Low,1,1710,0,0,2,Bank Transfer,Yes
+GYM0313,23,Female,Monthly,31,5,68,71,High,4,1595,0,2,3,Bank Transfer,Yes
+GYM0314,30,Female,Quarterly,20,3,15,38,Low,1,1545,1,0,2,Card,No
+GYM0315,28,Female,Monthly,29,0,61,13,Low,0,2134,0,0,5,Card,No
+GYM0316,46,Female,Annual,35,4,50,51,Medium,1,1035,0,0,2,Cash,No
+GYM0317,49,Female,Monthly,20,4,80,71,Medium,3,1230,0,0,3,Bank Transfer,Yes
+GYM0318,49,Male,Quarterly,44,4,50,64,Low,3,1124,0,0,3,Cash,Yes
+GYM0319,58,Male,Monthly,44,5,69,74,Medium,0,1460,0,0,2,UPI,No
+GYM0320,51,Male,Monthly,39,1,51,16,High,1,2113,0,1,5,UPI,No
+GYM0321,31,Male,Annual,48,6,60,84,High,1,1200,0,0,5,Cash,Yes
+GYM0322,22,Female,Quarterly,19,2,71,41,Low,0,1490,0,0,3,Cash,No
+GYM0323,44,Male,Monthly,6,4,50,47,Medium,2,2020,0,0,2,Cash,Yes
+GYM0324,57,Female,Annual,24,1,75,0,High,3,1064,0,0,2,Card,No
+GYM0325,59,Female,Annual,36,2,41,36,Low,1,1174,0,0,3,UPI,No
+GYM0326,27,Male,Monthly,38,5,63,79,Low,2,1612,2,0,3,UPI,Yes
+GYM0327,28,Female,Quarterly,19,3,74,49,Low,0,1134,1,2,3,Cash,No
+GYM0328,19,Female,Quarterly,15,4,69,62,Medium,1,1304,1,1,4,UPI,No
+GYM0329,24,Female,Quarterly,22,4,91,53,Low,4,1190,0,0,4,Card,Yes
+GYM0330,41,Male,Monthly,39,3,45,52,Medium,3,1512,0,0,4,Card,Yes
+GYM0331,41,Male,Monthly,3,5,35,71,High,1,2117,0,2,3,Cash,No
+GYM0332,33,Male,Annual,16,3,41,37,Low,1,1282,0,0,3,UPI,No
+GYM0333,31,Male,Annual,12,1,69,11,Medium,0,1278,0,0,4,Cash,No
+GYM0334,53,Male,Annual,39,2,66,53,Low,1,1475,0,0,4,UPI,No
+GYM0335,37,Female,Annual,23,4,60,36,Low,2,1126,1,1,4,UPI,Yes
+GYM0336,52,Female,Quarterly,5,4,39,63,High,0,1718,0,0,4,UPI,No
+GYM0337,59,Male,Quarterly,13,1,71,0,Medium,1,1289,1,0,2,UPI,No
+GYM0338,31,Male,Quarterly,3,2,37,27,High,0,1544,0,0,2,Bank Transfer,No
+GYM0339,26,Male,Quarterly,23,2,78,23,Medium,0,1405,0,0,3,Bank Transfer,No
+GYM0340,58,Male,Monthly,48,3,107,18,Low,1,1450,0,1,3,UPI,No
+GYM0341,45,Female,Monthly,28,1,64,19,Medium,0,2116,0,0,4,Cash,No
+GYM0342,30,Male,Quarterly,42,2,68,24,Low,2,1146,1,0,4,Card,No
+GYM0343,44,Male,Monthly,36,2,50,3,High,2,1511,0,0,5,Card,No
+GYM0344,40,Female,Monthly,43,4,27,67,Medium,1,1506,0,0,4,Cash,No
+GYM0345,56,Male,Quarterly,15,4,48,74,Medium,0,1328,1,0,4,Card,No
+GYM0346,29,Male,Monthly,46,3,39,61,Medium,3,1223,0,0,5,UPI,Yes
+GYM0347,60,Female,Monthly,12,3,33,47,Medium,1,1753,0,0,4,UPI,Yes
+GYM0348,58,Female,Annual,22,3,87,43,High,1,1374,0,1,4,Card,No
+GYM0349,25,Other,Annual,33,2,63,45,Low,1,1155,0,1,5,Bank Transfer,Yes
+GYM0350,25,Female,Monthly,14,1,64,34,Low,1,1371,0,1,4,Card,No
+GYM0351,40,Male,Monthly,13,2,53,42,Low,0,1835,0,0,3,UPI,No
+GYM0352,19,Female,Monthly,7,2,55,17,Medium,2,1707,0,0,3,UPI,No
+GYM0353,30,Female,Quarterly,1,1,74,17,Medium,1,1234,0,0,4,Bank Transfer,No
+GYM0354,36,Female,Annual,25,3,57,48,Low,0,1198,0,1,5,UPI,Yes
+GYM0355,59,Female,Monthly,48,4,67,35,Medium,1,1667,1,0,4,Card,Yes
+GYM0356,60,Female,Quarterly,11,1,55,20,Medium,1,1603,0,1,5,Card,No
+GYM0357,24,Female,Monthly,22,3,52,70,Low,2,1541,0,3,2,UPI,No
+GYM0358,56,Male,Monthly,45,3,34,51,High,0,2075,1,0,4,UPI,Yes
+GYM0359,21,Female,Annual,38,4,24,75,Medium,2,901,1,0,4,UPI,Yes
+GYM0360,50,Male,Monthly,1,3,54,45,Medium,2,1562,0,1,3,UPI,No
+GYM0361,54,Male,Monthly,25,1,59,13,Medium,1,1230,0,0,5,Card,Yes
+GYM0362,56,Female,Monthly,7,1,36,19,Medium,1,1368,0,0,4,Cash,No
+GYM0363,27,Female,Quarterly,12,3,57,33,High,1,1600,2,0,3,UPI,No
+GYM0364,56,Other,Annual,12,5,59,60,Medium,2,1398,1,0,4,Card,No
+GYM0365,22,Male,Annual,30,0,21,15,Medium,5,1066,0,0,2,UPI,No
+GYM0366,40,Female,Monthly,10,4,42,74,High,1,1986,0,2,3,UPI,No
+GYM0367,38,Female,Monthly,13,5,65,60,High,1,1359,0,0,4,Cash,No
+GYM0368,31,Male,Quarterly,11,3,65,54,High,0,1042,1,0,3,Cash,No
+GYM0369,18,Male,Monthly,18,4,38,56,Low,1,1654,0,0,3,Cash,Yes
+GYM0370,51,Male,Annual,32,2,61,33,Low,2,1332,0,0,5,UPI,Yes
+GYM0371,32,Female,Quarterly,20,3,75,48,Medium,1,1197,0,0,5,Card,Yes
+GYM0372,46,Male,Monthly,16,1,71,26,Medium,2,1737,0,0,4,UPI,No
+GYM0373,35,Other,Annual,25,0,56,1,Medium,0,1445,0,0,3,Bank Transfer,No
+GYM0374,34,Male,Monthly,30,5,50,88,High,1,1668,0,0,3,Card,Yes
+GYM0375,56,Other,Monthly,1,2,47,32,Low,0,1932,0,0,3,Bank Transfer,No
+GYM0376,22,Male,Quarterly,43,3,66,50,Low,1,1746,0,0,3,UPI,Yes
+GYM0377,49,Female,Quarterly,44,1,61,4,Medium,1,1658,0,0,3,UPI,No
+GYM0378,50,Male,Quarterly,29,1,69,40,Low,1,1376,0,1,3,Cash,No
+GYM0379,34,Male,Quarterly,28,3,60,48,Medium,1,1548,2,0,3,UPI,No
+GYM0380,29,Female,Annual,34,2,72,37,Medium,0,841,1,0,2,Card,No
+GYM0381,18,Female,Annual,22,4,60,38,Medium,1,1494,0,1,4,Card,Yes
+GYM0382,58,Female,Quarterly,18,4,71,47,Medium,2,1287,1,1,4,Bank Transfer,No
+GYM0383,58,Male,Monthly,17,4,73,72,Medium,0,1683,1,2,5,UPI,No
+GYM0384,28,Male,Quarterly,8,4,44,61,Medium,0,1493,0,1,3,Bank Transfer,No
+GYM0385,19,Male,Annual,41,6,27,63,Low,0,1160,0,1,4,UPI,Yes
+GYM0386,23,Male,Monthly,16,2,84,41,Medium,1,1345,0,0,4,UPI,Yes
+GYM0387,20,Female,Monthly,14,3,62,36,Medium,3,1819,0,2,3,Card,No
+GYM0388,53,Female,Monthly,47,5,29,88,Low,1,1770,0,1,4,UPI,Yes
+GYM0389,56,Female,Monthly,25,5,46,70,Medium,1,1834,0,0,4,Bank Transfer,Yes
+GYM0390,24,Female,Quarterly,30,1,71,17,High,1,1641,0,1,4,Bank Transfer,No
+GYM0391,50,Female,Monthly,12,3,53,57,Low,1,1486,0,0,3,Bank Transfer,Yes
+GYM0392,25,Female,Quarterly,14,5,49,61,Medium,1,1701,0,1,3,Bank Transfer,Yes
+GYM0393,33,Male,Annual,35,4,82,45,High,2,1313,0,0,2,Card,No
+GYM0394,43,Male,Annual,22,3,40,40,High,1,893,0,0,3,UPI,No
+GYM0395,48,Female,Monthly,8,3,44,53,Medium,0,1651,0,1,3,Cash,Yes
+GYM0396,55,Female,Monthly,41,3,62,27,Medium,3,1874,0,0,3,UPI,No
+GYM0397,19,Male,Quarterly,20,4,65,37,High,2,1257,0,1,4,Cash,No
+GYM0398,26,Male,Annual,33,3,66,53,Medium,2,1387,1,0,5,Card,Yes
+GYM0399,30,Female,Quarterly,17,3,73,36,Low,3,1292,0,1,3,Card,No
+GYM0400,31,Male,Annual,27,3,61,38,Low,3,1410,0,0,4,UPI,No
+GYM0401,60,Male,Monthly,38,2,66,6,High,0,2131,2,1,3,UPI,No
+GYM0402,51,Female,Annual,43,4,54,49,Medium,2,906,0,0,3,UPI,No
+GYM0403,31,Female,Monthly,10,7,59,100,Low,0,1337,0,1,3,UPI,No
+GYM0404,59,Male,Monthly,33,1,60,25,Medium,1,1398,1,0,4,UPI,Yes
+GYM0405,39,Female,Quarterly,44,4,62,48,High,1,1290,0,0,3,UPI,No
+GYM0406,39,Male,Monthly,31,2,71,48,Medium,3,2155,2,2,5,UPI,No
+GYM0407,36,Female,Monthly,7,4,67,49,High,3,2084,0,1,3,Card,No
+GYM0408,24,Male,Monthly,10,3,59,35,Medium,2,2011,0,2,3,UPI,No
+GYM0409,58,Female,Monthly,10,4,44,76,High,1,1930,0,0,2,Cash,Yes
+GYM0410,18,Male,Quarterly,6,5,59,74,High,1,1797,0,0,4,UPI,Yes
+GYM0411,25,Male,Monthly,37,3,58,36,Low,1,1676,2,0,4,Card,No
+GYM0412,27,Female,Quarterly,47,5,61,70,Medium,3,1796,0,0,4,UPI,Yes
+GYM0413,30,Male,Annual,25,0,96,16,Low,0,981,0,2,5,Card,No
+GYM0414,23,Male,Monthly,29,6,49,100,High,2,1719,0,1,5,Card,Yes
+GYM0415,18,Male,Monthly,38,4,65,47,Low,0,2038,1,0,3,Card,No
+GYM0416,47,Female,Annual,20,5,76,71,Medium,0,814,0,0,3,UPI,Yes
+GYM0417,59,Female,Annual,23,1,60,15,High,0,1441,0,0,4,Card,No
+GYM0418,23,Other,Quarterly,29,2,98,17,Low,3,1195,0,0,3,UPI,No
+GYM0419,30,Male,Annual,15,3,52,42,High,3,1057,0,1,5,UPI,Yes
+GYM0420,39,Male,Monthly,3,3,64,43,Low,2,1952,1,0,4,UPI,No
+GYM0421,57,Male,Monthly,28,4,44,71,Medium,1,1653,0,0,4,Card,No
+GYM0422,47,Male,Quarterly,40,5,52,86,Medium,1,1704,1,0,4,UPI,Yes
+GYM0423,50,Other,Monthly,4,1,62,10,Medium,0,1419,1,2,5,Cash,No
+GYM0424,42,Female,Quarterly,11,5,72,69,Medium,0,1652,0,0,4,UPI,No
+GYM0425,35,Female,Quarterly,13,3,63,51,High,1,1629,1,0,3,UPI,No
+GYM0426,26,Male,Quarterly,39,3,79,36,Medium,1,1650,0,1,5,UPI,Yes
+GYM0427,55,Female,Monthly,25,1,56,21,Medium,2,1943,0,0,4,UPI,Yes
+GYM0428,52,Male,Monthly,26,4,52,56,High,2,1201,0,0,3,Card,No
+GYM0429,19,Male,Monthly,31,0,104,0,High,2,1292,0,0,4,Cash,No
+GYM0430,48,Male,Monthly,14,4,65,46,Low,1,2162,0,0,4,Cash,Yes
+GYM0431,21,Male,Quarterly,35,1,46,32,High,2,1093,1,0,4,UPI,No
+GYM0432,49,Male,Monthly,2,3,46,41,Low,0,1750,0,1,2,UPI,No
+GYM0433,53,Male,Monthly,6,3,42,63,Medium,0,1214,0,0,2,Cash,No
+GYM0434,23,Male,Monthly,40,5,74,65,Medium,0,1799,1,0,3,UPI,Yes
+GYM0435,36,Female,Monthly,32,3,52,46,High,0,1635,0,0,3,UPI,No
+GYM0436,23,Male,Annual,9,2,60,57,Low,2,1498,0,2,3,Cash,No
+GYM0437,42,Male,Monthly,22,2,57,16,Low,1,1241,0,1,4,UPI,Yes
+GYM0438,57,Female,Annual,3,5,70,49,High,1,1170,1,1,3,UPI,No
+GYM0439,21,Female,Monthly,33,4,44,73,Low,1,1778,1,0,4,UPI,Yes
+GYM0440,35,Male,Quarterly,37,3,40,33,Medium,3,1500,0,0,2,Card,No
+GYM0441,59,Male,Monthly,14,3,62,43,Medium,1,1254,0,1,3,UPI,No
+GYM0442,30,Female,Monthly,17,1,68,7,Medium,4,2172,0,0,4,Card,No
+GYM0443,23,Male,Annual,12,4,64,60,Low,2,1201,0,0,4,UPI,Yes
+GYM0444,39,Male,Annual,19,1,44,3,Medium,0,867,0,0,3,UPI,No
+GYM0445,39,Female,Annual,14,4,70,55,High,0,1022,0,0,4,UPI,Yes
+GYM0446,46,Male,Monthly,12,3,45,48,Medium,1,1871,0,0,5,Cash,No
+GYM0447,31,Female,Monthly,21,7,49,88,Low,0,1334,0,0,4,UPI,Yes
+GYM0448,59,Female,Quarterly,42,2,42,20,Low,0,1317,0,1,3,Cash,No
+GYM0449,40,Female,Monthly,37,3,80,39,Medium,1,2089,0,0,3,UPI,No
+GYM0450,30,Male,Quarterly,15,6,69,69,High,0,1331,0,1,4,UPI,No
+GYM0451,59,Male,Quarterly,46,5,68,66,Medium,1,1640,0,1,3,UPI,Yes
+GYM0452,57,Male,Quarterly,11,2,79,30,Low,3,1484,0,0,4,Card,Yes
+GYM0453,39,Male,Annual,44,4,106,52,Medium,1,838,0,0,2,UPI,No
+GYM0454,19,Female,Quarterly,15,3,29,40,Low,1,1608,0,0,3,Cash,No
+GYM0455,43,Male,Monthly,26,4,45,57,Low,0,1818,0,0,3,Bank Transfer,Yes
+GYM0456,41,Male,Monthly,10,2,48,21,High,1,1376,0,0,3,Cash,No
+GYM0457,24,Female,Quarterly,37,3,44,51,Medium,0,1493,0,0,3,Card,Yes
+GYM0458,45,Female,Quarterly,16,1,40,32,Low,1,1407,0,1,3,Card,No
+GYM0459,54,Male,Monthly,42,3,53,37,Medium,0,1484,0,0,4,Card,Yes
+GYM0460,22,Male,Monthly,4,4,37,63,Low,0,2079,1,0,4,UPI,No
+GYM0461,49,Other,Quarterly,25,3,64,40,Low,0,1703,1,0,4,Cash,Yes
+GYM0462,24,Female,Annual,8,1,59,19,Medium,0,894,0,1,4,Cash,No
+GYM0463,50,Female,Quarterly,43,5,66,90,Medium,3,1618,0,0,3,UPI,Yes
+GYM0464,36,Female,Monthly,21,4,67,63,Medium,2,1533,0,0,4,Bank Transfer,No
+GYM0465,18,Female,Monthly,33,2,68,7,High,0,1545,1,0,4,Cash,No
+GYM0466,59,Male,Quarterly,43,3,52,48,Low,2,1050,1,0,4,UPI,No
+GYM0467,25,Male,Monthly,26,1,94,29,High,1,1493,2,1,4,Bank Transfer,No
+GYM0468,43,Male,Quarterly,3,2,62,26,Medium,1,1604,0,0,4,UPI,No
+GYM0469,25,Female,Quarterly,11,2,26,41,Low,2,1653,0,0,4,UPI,Yes
+GYM0470,58,Female,Monthly,11,5,41,63,High,0,2130,0,1,4,UPI,No
+GYM0471,49,Male,Monthly,44,2,28,11,Low,2,1459,1,0,5,Card,No
+GYM0472,52,Male,Monthly,44,4,58,59,Medium,1,1564,0,1,3,UPI,Yes
+GYM0473,36,Male,Annual,23,2,56,7,Medium,3,997,0,0,3,Bank Transfer,Yes
+GYM0474,38,Female,Quarterly,43,4,50,54,Low,1,1543,0,2,4,UPI,No
+GYM0475,45,Male,Monthly,12,3,92,58,High,2,1468,1,1,4,UPI,No
+GYM0476,51,Male,Annual,33,5,67,49,Low,2,1081,1,0,3,Card,No
+GYM0477,54,Male,Monthly,19,2,70,13,High,3,2125,0,0,4,UPI,No
+GYM0478,18,Male,Monthly,12,1,42,2,Low,4,2133,0,1,4,Card,No
+GYM0479,46,Male,Annual,13,1,41,14,Low,3,1469,0,0,2,UPI,No
+GYM0480,22,Male,Monthly,21,2,59,24,Medium,2,1447,0,0,3,Bank Transfer,No
+GYM0481,30,Male,Monthly,17,1,61,31,High,2,1817,0,0,3,Card,No
+GYM0482,53,Male,Quarterly,11,4,26,69,Low,0,1240,1,2,3,UPI,No
+GYM0483,28,Male,Monthly,17,3,55,49,High,2,2070,2,2,5,UPI,No
+GYM0484,52,Male,Quarterly,7,7,58,100,Low,1,1161,0,0,3,UPI,No
+GYM0485,37,Male,Monthly,47,1,54,19,Medium,3,1936,0,0,3,Bank Transfer,No
+GYM0486,28,Female,Monthly,19,4,44,47,Medium,2,1394,0,0,1,Card,No
+GYM0487,32,Male,Monthly,6,2,49,39,Low,1,1769,0,0,3,UPI,No
+GYM0488,40,Male,Monthly,28,2,55,15,High,3,2080,0,0,3,UPI,No
+GYM0489,50,Male,Monthly,43,3,60,53,Medium,0,1262,0,1,3,Cash,No
+GYM0490,44,Male,Monthly,18,0,68,14,Medium,2,1348,0,2,5,UPI,No
+GYM0491,58,Male,Annual,41,4,76,60,Medium,0,852,0,0,4,Card,Yes
+GYM0492,55,Male,Monthly,30,6,53,84,Medium,1,1218,0,1,4,Cash,Yes
+GYM0493,50,Female,Monthly,36,3,50,48,Medium,1,1885,0,0,3,UPI,No
+GYM0494,43,Male,Monthly,15,4,65,23,High,1,1701,0,1,5,Card,No
+GYM0495,30,Male,Monthly,2,5,68,75,Medium,1,1546,1,1,4,UPI,No
+GYM0496,35,Male,Monthly,17,3,51,41,Medium,2,2063,2,0,3,UPI,No
+GYM0497,23,Male,Quarterly,45,2,71,28,Medium,0,1363,0,0,2,Bank Transfer,Yes
+GYM0498,34,Male,Monthly,38,0,75,8,Medium,2,1526,0,0,3,Card,No
+GYM0499,57,Female,Annual,38,4,80,56,Medium,0,886,0,3,4,Cash,No
+GYM0500,36,Female,Annual,43,3,88,29,Medium,0,1166,0,0,5,Card,Yes
